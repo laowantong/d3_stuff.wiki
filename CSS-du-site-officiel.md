@@ -1,4 +1,4 @@
-J'ai récemment intégrés certains éléments du style du site officiel.
+J'ai récemment intégré certains éléments du style du site officiel.
 
 # Palette
 
@@ -6,7 +6,7 @@ Voici la couleur des différents éléments apparaissant par exemple sur la [pag
 
 - Bleu: #02A7E3 (pour les filières ingénierie, mais aussi parfois comme fond de bouton)
 - Orange: #F6A800 (pour les filières management, mais aussi parfois comme fond de bouton)
-- Jaune: #FFDD00 (fond, essentiellement bannières et blocs de texte)
+- Jaune: #FFDD00 (couleur officielle de l'ISFATES, fond, essentiellement bannières et blocs de texte)
 - Noir: #151515
 - Gris clair: #F6F6F7
 - Blanc: #FFFFFF
